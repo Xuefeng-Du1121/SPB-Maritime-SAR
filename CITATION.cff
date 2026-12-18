@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite the following manuscript."
+title: "Shared-parameter Bayesian belief for multi-UAV maritime search of co-drifting survivors: Evaluation on recorded drifter trajectories"
+authors:
+  - family-names: "Fu"
+    given-names: "Lingchen"
+    affiliation: "Wuxi Taihu University"
+  - family-names: "Yao"
+    given-names: "Han"
+    affiliation: "China Institute of Marine Technology & Economy"
+  - family-names: "Du"
+    given-names: "Xuefeng"
+    affiliation: "Dalian Jiaotong University"
+    email: "xuefeng.du@outlook.com"
+license: "MIT"
+year: 2026

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# macOS / exFAT metadata
+.DS_Store
+._*
+
+# Large runtime / raw oceanographic data (download via DOIs in README.md)
+runs/
+logs/
+*.nc
+*.nc4
+*.pt
+*.pth
+results/*_dryrun/
