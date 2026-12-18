@@ -1,0 +1,153 @@
+{
+  "planners": {
+    "sector-search": {
+      "episodes": 100,
+      "identical_detected_at": 100,
+      "success_rate": 0.9766666666666667,
+      "ttd_all": 0.3027222222222223,
+      "paper_success_rate": 0.9766666666666667,
+      "paper_ttd_all": 0.3027222222222223
+    },
+    "expanding-square": {
+      "episodes": 100,
+      "identical_detected_at": 100,
+      "success_rate": 0.9566666666666667,
+      "ttd_all": 0.257537037037037,
+      "paper_success_rate": 0.9566666666666667,
+      "paper_ttd_all": 0.257537037037037
+    },
+    "aco-search": {
+      "episodes": 100,
+      "identical_detected_at": 100,
+      "success_rate": 0.9366666666666665,
+      "ttd_all": 0.26840740740740743,
+      "paper_success_rate": 0.9366666666666665,
+      "paper_ttd_all": 0.26840740740740743
+    },
+    "pvf-greedy": {
+      "episodes": 100,
+      "identical_detected_at": 100,
+      "success_rate": 0.7033333333333333,
+      "ttd_all": 0.4674999999999999,
+      "paper_success_rate": 0.7033333333333333,
+      "paper_ttd_all": 0.4674999999999999
+    },
+    "sector-search-reloc": {
+      "episodes": 6,
+      "success_rate": 1.0,
+      "ttd_all": 0.3021604938271605,
+      "relocations": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "note": "smoke run only (B0 belief); not a result"
+    },
+    "expanding-square-reloc": {
+      "episodes": 6,
+      "success_rate": 0.9444444444444443,
+      "ttd_all": 0.3109567901234568,
+      "relocations": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "note": "smoke run only (B0 belief); not a result"
+    }
+  },
+  "version_check": [
+    {
+      "planner": "sector-search",
+      "case": 0,
+      "repeat": 0,
+      "identical": true,
+      "steps": 277
+    },
+    {
+      "planner": "sector-search",
+      "case": 0,
+      "repeat": 1,
+      "identical": true,
+      "steps": 23
+    },
+    {
+      "planner": "sector-search",
+      "case": 1,
+      "repeat": 0,
+      "identical": true,
+      "steps": 274
+    },
+    {
+      "planner": "sector-search",
+      "case": 1,
+      "repeat": 1,
+      "identical": true,
+      "steps": 111
+    },
+    {
+      "planner": "expanding-square",
+      "case": 0,
+      "repeat": 0,
+      "identical": true,
+      "steps": 324
+    },
+    {
+      "planner": "expanding-square",
+      "case": 0,
+      "repeat": 1,
+      "identical": true,
+      "steps": 132
+    },
+    {
+      "planner": "expanding-square",
+      "case": 1,
+      "repeat": 0,
+      "identical": true,
+      "steps": 78
+    },
+    {
+      "planner": "expanding-square",
+      "case": 1,
+      "repeat": 1,
+      "identical": true,
+      "steps": 180
+    },
+    {
+      "planner": "aco-search",
+      "case": 0,
+      "repeat": 0,
+      "identical": true,
+      "steps": 250
+    },
+    {
+      "planner": "aco-search",
+      "case": 0,
+      "repeat": 1,
+      "identical": true,
+      "steps": 17
+    },
+    {
+      "planner": "aco-search",
+      "case": 1,
+      "repeat": 0,
+      "identical": true,
+      "steps": 57
+    },
+    {
+      "planner": "aco-search",
+      "case": 1,
+      "repeat": 1,
+      "identical": true,
+      "steps": 360
+    }
+  ],
+  "later_planners_identical": true,
+  "bit_exact_vs_paper": true,
+  "runtime_s": 2850.2
+}
