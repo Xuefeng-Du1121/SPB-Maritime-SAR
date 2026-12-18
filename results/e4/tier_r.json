@@ -1,0 +1,3175 @@
+{
+ "points": {
+  "glad-6h": {
+   "n_episodes": 76,
+   "n_events": 38,
+   "reduction": 0.9763979554299458,
+   "T_h": 6.721271929824561,
+   "S_m2": 26752143.308044616,
+   "I_m2": 202066.2454874864,
+   "kappa": 0.9925033510967489,
+   "rho_hat": 0.984971545934683
+  },
+  "glad-12h": {
+   "n_episodes": 75,
+   "n_events": 30,
+   "reduction": 0.9704470058405441,
+   "T_h": 12.93138888888889,
+   "S_m2": 62894262.735329576,
+   "I_m2": 360093.6251557072,
+   "kappa": 0.9943072122479036,
+   "rho_hat": 0.9886077596138229
+  },
+  "laser-12h-drogued": {
+   "n_episodes": 166,
+   "n_events": 79,
+   "reduction": 0.9666586998343623,
+   "T_h": 12.97373417721519,
+   "S_m2": 67003658.506155185,
+   "I_m2": 1099865.3626456338,
+   "kappa": 0.9838500961453259,
+   "rho_hat": 0.9679254802829246
+  },
+  "laser-12h-all": {
+   "n_episodes": 200,
+   "n_events": 100,
+   "reduction": 0.9532191245486636,
+   "T_h": 12.97075,
+   "S_m2": 66986001.36409799,
+   "I_m2": 1099522.8540419298,
+   "kappa": 0.9838508571878046,
+   "rho_hat": 0.967926968338922
+  }
+ },
+ "rows": [
+  {
+   "dataset": "glad",
+   "index": 0,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 1,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2190.0,
+    "e_before": 45055032.18399311,
+    "e_after": 167393.63706576615
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 2,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 690.0,
+    "e_before": 7338316.962451298,
+    "e_after": 999817.0774683396
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 3,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 5820.0,
+    "e_before": 23986506.577724867,
+    "e_after": 2057960.9935643454
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 4,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 5,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 6,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 7,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 8,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 9,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2580.0,
+    "e_before": 28256838.35587141,
+    "e_after": 263111.4686750979
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 10,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 11,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 8220.0,
+    "e_before": 207708943.1843205,
+    "e_after": 353777.27256791666
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 12,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3600.0,
+    "e_before": 110532851.09556402,
+    "e_after": 1077931.1035158774
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 13,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 14,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 480.0,
+    "e_before": 60462293.16021979,
+    "e_after": 259230.17252135792
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 15,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 16,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 660.0,
+    "e_before": 37505363.729711406,
+    "e_after": 852848.1150730764
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 17,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 18,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1530.0,
+    "e_before": 46050533.637538165,
+    "e_after": 2364817.4468533527
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 19,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 180.0,
+    "e_before": 61531636.00882824,
+    "e_after": 111599.29109568794
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 20,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2430.0,
+    "e_before": 92644474.41131797,
+    "e_after": 2357044.0293763485
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 21,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 22,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 23,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 450.0,
+    "e_before": 93354248.67252132,
+    "e_after": 6394211.004697357
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 24,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 8760.0,
+    "e_before": 408539120.2260554,
+    "e_after": 1797155.5664116158
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 25,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 660.0,
+    "e_before": 1545347.2720335182,
+    "e_after": 289683.01456933253
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 26,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 27,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 28,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 29,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6480.0,
+    "e_before": 282496337.9205484,
+    "e_after": 8597406.933528922
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 30,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 240.0,
+    "e_before": 142538001.8791805,
+    "e_after": 5786803.211117617
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 31,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 32,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1320.0,
+    "e_before": 34994094.78010358,
+    "e_after": 47416.74540026423
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 33,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 34,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 9060.0,
+    "e_before": 463416800.557848,
+    "e_after": 3646031.318266581
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 35,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 36,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3240.0,
+    "e_before": 167649043.07195187,
+    "e_after": 448875.4908104458
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 37,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6600.0,
+    "e_before": 18893002.70317789,
+    "e_after": 6111824.858584441
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 38,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 39,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 810.0,
+    "e_before": 68480950.6182128,
+    "e_after": 3424294.6860150644
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 40,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1410.0,
+    "e_before": 28091183.412370287,
+    "e_after": 3598879.3990189545
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 41,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 42,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 43,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 44,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3990.0,
+    "e_before": 185486110.29530698,
+    "e_after": 2252164.1210658434
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 45,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 46,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 47,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 48,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 570.0,
+    "e_before": 17057183.00318866,
+    "e_after": 281635.94710346835
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 49,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 50,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 870.0,
+    "e_before": 6886249.358373148,
+    "e_after": 1492933.864211551
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 51,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 630.0,
+    "e_before": 26803157.23346915,
+    "e_after": 4236505.062319084
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 52,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 53,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3120.0,
+    "e_before": 18124118.212447286,
+    "e_after": 248605.33673261298
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 54,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 55,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 56,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 57,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 58,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 360.0,
+    "e_before": 17324768.648512885,
+    "e_after": 699446.8486811816
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 59,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 60,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 61,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 9780.0,
+    "e_before": 30032973.832429864,
+    "e_after": 6940.474779980921
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 62,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 63,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 64,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 65,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 30.0,
+    "e_before": 139595331.73696512,
+    "e_after": 8315.61685180154
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 66,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 67,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 510.0,
+    "e_before": 16363967.964876272,
+    "e_after": 694223.9651543424
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 68,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 330.0,
+    "e_before": 8697606.40880397,
+    "e_after": 64317.28815743318
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 69,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 960.0,
+    "e_before": 33706334.74196047,
+    "e_after": 533530.6663865896
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 70,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 71,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 630.0,
+    "e_before": 28588869.15095848,
+    "e_after": 3039856.6883469755
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 72,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6690.0,
+    "e_before": 49405477.441528246,
+    "e_after": 232425.21725052322
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 73,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1260.0,
+    "e_before": 11385942.71447528,
+    "e_after": 947390.1556264248
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 74,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 990.0,
+    "e_before": 31666450.613969207,
+    "e_after": 3500210.5944946646
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 75,
+   "delay_s": 21600.0,
+   "comp": "drogued",
+   "event": {
+    "t": 540.0,
+    "e_before": 28743778.667969264,
+    "e_after": 3469850.587293459
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 76,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 510.0,
+    "e_before": 207697142.1948583,
+    "e_after": 425573.7076901864
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 77,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 78,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 79,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 80,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 81,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4020.0,
+    "e_before": 125279768.91149856,
+    "e_after": 127058.68883510632
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 82,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 5190.0,
+    "e_before": 59563640.80696782,
+    "e_after": 1091418.5490664968
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 83,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 5940.0,
+    "e_before": 378128029.69670963,
+    "e_after": 2610678.8365135225
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 84,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 7080.0,
+    "e_before": 132239109.25231472,
+    "e_after": 101504.75008525056
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 85,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 240.0,
+    "e_before": 1025308.5641325921,
+    "e_after": 21046322.68933415
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 86,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 87,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1770.0,
+    "e_before": 263265301.45955604,
+    "e_after": 764469.1577457888
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 88,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 89,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 90,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 91,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 8100.0,
+    "e_before": 130657052.54883368,
+    "e_after": 1700031.1694136357
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 92,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 93,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6390.0,
+    "e_before": 211708910.25879276,
+    "e_after": 1010196.3740689906
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 94,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2580.0,
+    "e_before": 127954384.58341682,
+    "e_after": 898543.2310758118
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 95,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6960.0,
+    "e_before": 144915055.89845067,
+    "e_after": 26474875.307655454
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 96,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2340.0,
+    "e_before": 577108567.0252409,
+    "e_after": 1157707.3802540996
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 97,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 98,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 99,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1470.0,
+    "e_before": 26277649.56684331,
+    "e_after": 1460282.0185081125
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 100,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 101,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 102,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2250.0,
+    "e_before": 70975647.08352178,
+    "e_after": 2056708.739193664
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 103,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 600.0,
+    "e_before": 21860689.783887267,
+    "e_after": 3141306.451296424
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 104,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 9660.0,
+    "e_before": 667022784.7416815,
+    "e_after": 19302658.28573814
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 105,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 106,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 107,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 30.0,
+    "e_before": 150200602.4765591,
+    "e_after": 559662.8985154128
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 108,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 30.0,
+    "e_before": 108651065.84957135,
+    "e_after": 648795.3067663052
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 109,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 60.0,
+    "e_before": 132651880.96812078,
+    "e_after": 3213765.6724380315
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 110,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 111,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 112,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 113,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 114,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 115,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 9720.0,
+    "e_before": 396106330.5349543,
+    "e_after": 35303544.87318019
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 116,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 117,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 118,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3240.0,
+    "e_before": 28453526.807246298,
+    "e_after": 190227.939388751
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 119,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6150.0,
+    "e_before": 45668724.97462052,
+    "e_after": 6621065.924978122
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 120,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4290.0,
+    "e_before": 202143304.77694353,
+    "e_after": 879331.1530778591
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 121,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 122,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 123,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 124,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 125,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 126,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 630.0,
+    "e_before": 16435316.584449695,
+    "e_after": 866901.7692531901
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 127,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 128,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 129,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 130,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 131,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 690.0,
+    "e_before": 63768487.03888368,
+    "e_after": 52176.66529180667
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 132,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 390.0,
+    "e_before": 55232380.019340135,
+    "e_after": 11502693.936718583
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 133,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1170.0,
+    "e_before": 180230956.77560902,
+    "e_after": 423827.02176386554
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 134,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 135,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 136,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 137,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 240.0,
+    "e_before": 84667004.54678336,
+    "e_after": 81626.43862757996
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 138,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 139,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1170.0,
+    "e_before": 50398538.16606342,
+    "e_after": 57000.93324450338
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 140,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 141,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 142,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 143,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 144,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 145,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 146,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 147,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 148,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "glad",
+   "index": 149,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 7680.0,
+    "e_before": 248343987.97424072,
+    "e_after": 1294791.8333151585
+   }
+  },
+  {
+   "dataset": "glad",
+   "index": 150,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 0,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 5100.0,
+    "e_before": 161492685.39473027,
+    "e_after": 562213.087144038
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 1,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 2,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 3,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 4,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 5,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 6,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1740.0,
+    "e_before": 100804753.70170237,
+    "e_after": 2077140.8285099347
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 7,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 8,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 7860.0,
+    "e_before": 366838898.3605646,
+    "e_after": 58982491.887158625
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 9,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1020.0,
+    "e_before": 81135249.56756178,
+    "e_after": 511085.92419301136
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 10,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4950.0,
+    "e_before": 26509045.44687938,
+    "e_after": 708365.417213625
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 11,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 12,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1380.0,
+    "e_before": 565958063.8127785,
+    "e_after": 894936.5583854967
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 13,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 14,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 15,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1080.0,
+    "e_before": 127657206.64432478,
+    "e_after": 359925.0459808903
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 16,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 10230.0,
+    "e_before": 785758984.4335232,
+    "e_after": 314818.0334290499
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 17,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 18,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 19,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 20,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 660.0,
+    "e_before": 3594684.4131761296,
+    "e_after": 1510669.8759460188
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 21,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 22,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 540.0,
+    "e_before": 1223274.0803469578,
+    "e_after": 2371352.4260620466
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 23,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 24,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 25,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 4410.0,
+    "e_before": 175897176.81889445,
+    "e_after": 1196583.0223267719
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 26,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6480.0,
+    "e_before": 556529905.0632639,
+    "e_after": 46692245.22216633
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 27,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 28,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2910.0,
+    "e_before": 82962627.68638438,
+    "e_after": 61190.42958221215
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 29,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 30,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 31,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 1200.0,
+    "e_before": 17167952.158295855,
+    "e_after": 3074459.45364016
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 32,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": {
+    "t": 6120.0,
+    "e_before": 1543889063.1671321,
+    "e_after": 117768607.08862822
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 33,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 870.0,
+    "e_before": 8131962.767542443,
+    "e_after": 7104079.068788501
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 34,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 6330.0,
+    "e_before": 464136428.9118113,
+    "e_after": 2941440.6800776497
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 35,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 36,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 90.0,
+    "e_before": 76222838.41970861,
+    "e_after": 698718.877163852
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 37,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 38,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 30.0,
+    "e_before": 67046267.96331928,
+    "e_after": 2236339.7152584065
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 39,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3060.0,
+    "e_before": 98203919.8941588,
+    "e_after": 265510.97739899915
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 40,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 240.0,
+    "e_before": 16220332.046920836,
+    "e_after": 2782970.3072472177
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 41,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1470.0,
+    "e_before": 51794557.15076375,
+    "e_after": 299129.1083683528
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 42,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 43,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 5850.0,
+    "e_before": 69740594.81974599,
+    "e_after": 2064979.1387184553
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 44,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 45,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 46,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 47,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": {
+    "t": 4740.0,
+    "e_before": 377393221.4884045,
+    "e_after": 36474634.934080265
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 48,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 49,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2460.0,
+    "e_before": 184388462.70994735,
+    "e_after": 726308.0122427406
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 50,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 51,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 8160.0,
+    "e_before": 212831576.48731863,
+    "e_after": 6389038.821781075
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 52,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3300.0,
+    "e_before": 79707030.4104074,
+    "e_after": 7324046.443178656
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 53,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 480.0,
+    "e_before": 8934330.955510277,
+    "e_after": 26263.670456617256
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 54,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 55,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6450.0,
+    "e_before": 251019877.74953097,
+    "e_after": 139177.30727575632
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 56,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 57,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2520.0,
+    "e_before": 25213368.651170954,
+    "e_after": 4810431.726311742
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 58,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 810.0,
+    "e_before": 20556477.87869792,
+    "e_after": 9933166.751521219
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 59,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 2280.0,
+    "e_before": 89649503.78088474,
+    "e_after": 6906269.818953784
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 60,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6990.0,
+    "e_before": 237350603.7814877,
+    "e_after": 1238315.7338316971
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 61,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 270.0,
+    "e_before": 130653826.94604155,
+    "e_after": 197615.8595495042
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 62,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3300.0,
+    "e_before": 58248012.31081372,
+    "e_after": 964635.9749089779
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 63,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 64,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1110.0,
+    "e_before": 45866448.779999256,
+    "e_after": 6318663.466372512
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 65,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 66,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2160.0,
+    "e_before": 1813265.8141883288,
+    "e_after": 652141.0766839862
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 67,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 600.0,
+    "e_before": 99790121.46622302,
+    "e_after": 14715994.517347513
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 68,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 69,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 990.0,
+    "e_before": 6478050.210207619,
+    "e_after": 3353523.748108919
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 70,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 600.0,
+    "e_before": 98651514.64988232,
+    "e_after": 894411.0895445917
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 71,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4800.0,
+    "e_before": 860873113.9542727,
+    "e_after": 776966.8573412624
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 72,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 960.0,
+    "e_before": 87170006.74187876,
+    "e_after": 367556.175808222
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 73,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 74,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 75,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 76,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 77,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 78,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3960.0,
+    "e_before": 228976788.22114688,
+    "e_after": 1815895.0555706392
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 79,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 80,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1440.0,
+    "e_before": 48415672.48914802,
+    "e_after": 526684.4626637823
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 81,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 330.0,
+    "e_before": 2145514.4122114484,
+    "e_after": 10634807.804031355
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 82,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6300.0,
+    "e_before": 453917148.84255004,
+    "e_after": 50785760.91925701
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 83,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 84,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 570.0,
+    "e_before": 10848388.186646681,
+    "e_after": 2668168.551293355
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 85,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 86,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1410.0,
+    "e_before": 73509198.69492134,
+    "e_after": 36706280.19209826
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 87,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1650.0,
+    "e_before": 447366977.7392764,
+    "e_after": 519621.9395505971
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 88,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 89,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2460.0,
+    "e_before": 174581287.8806221,
+    "e_after": 9495341.902175559
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 90,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2760.0,
+    "e_before": 6897606.124788149,
+    "e_after": 1951377.843342511
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 91,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 92,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 93,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 94,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 870.0,
+    "e_before": 34230188.0190779,
+    "e_after": 2307328.8222052534
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 95,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 2580.0,
+    "e_before": 25519600.624491338,
+    "e_after": 25776141.472267143
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 96,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 97,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 98,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 99,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": {
+    "t": 300.0,
+    "e_before": 57448440.45847702,
+    "e_after": 91694748.83907236
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 100,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1650.0,
+    "e_before": 187210583.9399634,
+    "e_after": 189298.34587121505
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 101,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 960.0,
+    "e_before": 293668651.34186435,
+    "e_after": 375710.8967487876
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 102,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 103,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 104,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1230.0,
+    "e_before": 34987699.64641827,
+    "e_after": 128974.60460011248
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 105,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 106,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 107,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2670.0,
+    "e_before": 116827356.73930663,
+    "e_after": 5805409.8363113385
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 108,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 109,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 110,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 111,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 112,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 113,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4650.0,
+    "e_before": 124710140.10295579,
+    "e_after": 1613835.8749667055
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 114,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 9630.0,
+    "e_before": 247210896.37240648,
+    "e_after": 9013208.735096522
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 115,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 116,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 117,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 118,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1680.0,
+    "e_before": 134903255.8735654,
+    "e_after": 148708.48733648495
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 119,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 630.0,
+    "e_before": 58851544.21832731,
+    "e_after": 3285626.0493688886
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 120,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 121,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 122,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 123,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 124,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": {
+    "t": 510.0,
+    "e_before": 3270021.156567677,
+    "e_after": 9753588.535418399
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 125,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 126,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 127,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3900.0,
+    "e_before": 84357200.8519806,
+    "e_after": 1549181.3189826005
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 128,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 8970.0,
+    "e_before": 325052953.89732,
+    "e_after": 84654.38350190087
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 129,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 130,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 9900.0,
+    "e_before": 139028967.07264546,
+    "e_after": 1674958.2286317341
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 131,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2700.0,
+    "e_before": 69327749.60836269,
+    "e_after": 1973565.5355217196
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 132,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 133,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 134,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 135,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 136,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 137,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 138,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 139,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1110.0,
+    "e_before": 29950000.04874042,
+    "e_after": 5799884.0984116085
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 140,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6840.0,
+    "e_before": 420694487.3407092,
+    "e_after": 14328132.529142832
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 141,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4110.0,
+    "e_before": 151894068.83289817,
+    "e_after": 2771388.116787851
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 142,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 143,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 144,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 145,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 9720.0,
+    "e_before": 303026861.5137713,
+    "e_after": 241891.54994773137
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 146,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 30.0,
+    "e_before": 212699644.8398943,
+    "e_after": 740400.6663638969
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 147,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 780.0,
+    "e_before": 20588978.679601546,
+    "e_after": 954175.3878514202
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 148,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 149,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 960.0,
+    "e_before": 37735835.77055912,
+    "e_after": 485564.36272497626
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 150,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 151,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": {
+    "t": 2070.0,
+    "e_before": 60688371.08274978,
+    "e_after": 33862022.55340375
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 152,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 153,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 7920.0,
+    "e_before": 60539770.06155246,
+    "e_after": 381385.8069763894
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 154,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 155,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 156,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 960.0,
+    "e_before": 111095817.98549771,
+    "e_after": 3020132.2531402376
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 157,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 9000.0,
+    "e_before": 202002417.3934912,
+    "e_after": 43156832.52074089
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 158,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 159,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 3060.0,
+    "e_before": 272298709.9376148,
+    "e_after": 4313101.922221817
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 160,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 161,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 162,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": {
+    "t": 3420.0,
+    "e_before": 107809866.6087442,
+    "e_after": 5621083.965706026
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 163,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 3840.0,
+    "e_before": 409784512.2734691,
+    "e_after": 400259.77456179826
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 164,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 165,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 166,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 167,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 5940.0,
+    "e_before": 312954513.5225681,
+    "e_after": 1997201.1921975333
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 168,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4890.0,
+    "e_before": 191800761.4056286,
+    "e_after": 17413369.930489577
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 169,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 170,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 8550.0,
+    "e_before": 352223529.382407,
+    "e_after": 19047728.948356584
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 171,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 172,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 1740.0,
+    "e_before": 209427009.38152158,
+    "e_after": 6770129.816337343
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 173,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4860.0,
+    "e_before": 154388630.33329278,
+    "e_after": 381280.69523620605
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 174,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 90.0,
+    "e_before": 106644411.82243983,
+    "e_after": 515533.0264382025
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 175,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 8940.0,
+    "e_before": 288571754.7657574,
+    "e_after": 37564561.243339315
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 176,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 177,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4830.0,
+    "e_before": 219579806.43258786,
+    "e_after": 1356466.634179117
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 178,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 179,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4920.0,
+    "e_before": 100890471.3190716,
+    "e_after": 163441.0393074423
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 180,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 181,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 182,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 6120.0,
+    "e_before": 129476648.45526096,
+    "e_after": 710139.6164386877
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 183,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 184,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 7800.0,
+    "e_before": 297036655.57584107,
+    "e_after": 8714908.899850186
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 185,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 186,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 187,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 188,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 10410.0,
+    "e_before": 163851111.69109142,
+    "e_after": 6369915.720991781
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 189,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 1200.0,
+    "e_before": 71135732.87465167,
+    "e_after": 171855.51392354284
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 190,
+   "delay_s": 43200.0,
+   "comp": "mixed",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 191,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 2520.0,
+    "e_before": 209783279.1604039,
+    "e_after": 561621.1427590152
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 192,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 4170.0,
+    "e_before": 236883198.39325222,
+    "e_after": 1044009.6805455327
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 193,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 194,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 750.0,
+    "e_before": 12056750.100552373,
+    "e_after": 638820.2847919512
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 195,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 196,
+   "delay_s": 43200.0,
+   "comp": "undrogued",
+   "event": {
+    "t": 6930.0,
+    "e_before": 655267348.6620083,
+    "e_after": 8485797.028973125
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 197,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 5220.0,
+    "e_before": 354406313.42211616,
+    "e_after": 376902.90006311267
+   }
+  },
+  {
+   "dataset": "laser",
+   "index": 198,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": null
+  },
+  {
+   "dataset": "laser",
+   "index": 199,
+   "delay_s": 43200.0,
+   "comp": "drogued",
+   "event": {
+    "t": 5460.0,
+    "e_before": 241367976.11112562,
+    "e_after": 5051325.657872016
+   }
+  }
+ ]
+}
