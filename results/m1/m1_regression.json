@@ -1,0 +1,34 @@
+{
+  "jobs": [
+    [
+      "anchor",
+      "test",
+      50
+    ],
+    [
+      "pvf-greedy",
+      "test",
+      10
+    ],
+    [
+      "pvf-greedy",
+      "validation",
+      10
+    ]
+  ],
+  "episodes": 140,
+  "mismatches": [],
+  "bit_exact": true,
+  "paper_test_phys30": {
+    "source": "/home/ubuntu-a/data/peva-phys-residual/runs/complete-paper-v4/eval/test-phys30/episodes.jsonl",
+    "episodes": 100,
+    "identical_detected_at": 100,
+    "success_rate": 0.9733333333333334,
+    "ttd_all": 0.20964814814814814,
+    "paper_success_rate": 0.9733333333333334,
+    "paper_ttd_all": 0.20964814814814814
+  },
+  "runtime_s": 1662.3,
+  "numpy": "1.26.4",
+  "torch": "2.11.0+cpu"
+}
