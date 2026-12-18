@@ -1,0 +1,42 @@
+{
+  "experiment": "E2+E3 (Tier S)",
+  "registered": "2026-10-28",
+  "doc": "02 sec 6.1 (H2, H3), sec 6.2, sec 6.5 (E2/E3 execution rules)",
+  "planner": "anchor (theta 30 deg, alpha 4, peaks = G)",
+  "model_default": "sbsar.belief.spb.IncidentModel() defaults; truth = belief prior unless a cell overrides",
+  "beliefs": {
+    "B0": {"mode": "fixed"},
+    "B2": {"mode": "independent", "M": 64, "N": 32, "n_mh": 10, "track_entropy": true},
+    "B3": {"mode": "shared", "M": 64, "N": 32, "n_mh": 10, "sigma_nu": 0.0, "track_entropy": true},
+    "B4": {"mode": "shared", "M": 64, "N": 32, "n_mh": 10, "sigma_nu": 0.005, "track_entropy": true},
+    "B5": {"mode": "oracle"}
+  },
+  "region_rule": "delay >= 24 h: region 80 km, grid 40 x 40",
+  "scenarios": "16 anchor-paper scenarios, rows[r mod 16]; persistence cells: the 12 with t0 - 2 d inside the forcing",
+  "cells": [
+    {"id": "e2-G3-d12", "exp": "E2", "G": 3, "delay_h": 12, "n": 400, "beliefs": ["B2", "B4", "B3"], "role": "H2"},
+    {"id": "e3-d2", "exp": "E3", "delay_h": 2, "n": 200, "beliefs": ["B0", "B4", "B5"], "role": "H3"},
+    {"id": "e3-d24", "exp": "E3", "delay_h": 24, "n": 200, "beliefs": ["B0", "B4", "B5"], "role": "H3"},
+    {"id": "e2-G1-d12", "exp": "E2", "G": 1, "delay_h": 12, "n": 200, "beliefs": ["B2", "B3", "B4"]},
+    {"id": "e2-G2-d12", "exp": "E2", "G": 2, "delay_h": 12, "n": 200, "beliefs": ["B2", "B3", "B4"]},
+    {"id": "e2-G4-d12", "exp": "E2", "G": 4, "delay_h": 12, "n": 200, "beliefs": ["B2", "B3", "B4"]},
+    {"id": "e2-G6-d12", "exp": "E2", "G": 6, "delay_h": 12, "n": 200, "beliefs": ["B2", "B3", "B4"]},
+    {"id": "e3-d6", "exp": "E3", "delay_h": 6, "n": 200, "beliefs": ["B0", "B4", "B5"]},
+    {"id": "e3-d12", "exp": "E3", "delay_h": 12, "n": 200, "beliefs": ["B0", "B4", "B5"]},
+    {"id": "e3-sb0.05", "exp": "E3", "delay_h": 12, "sigma_b_mps": 0.05, "n": 200, "beliefs": ["B0", "B4", "B5"]},
+    {"id": "e3-sb0.2", "exp": "E3", "delay_h": 12, "sigma_b_mps": 0.2, "n": 200, "beliefs": ["B0", "B4", "B5"]},
+    {"id": "e3-sb0.3", "exp": "E3", "delay_h": 12, "sigma_b_mps": 0.3, "n": 200, "beliefs": ["B0", "B4", "B5"]},
+    {"id": "e3-s0-0.5", "exp": "E3", "delay_h": 12, "sigma0_m": 500.0, "n": 200, "beliefs": ["B0", "B4", "B5"]},
+    {"id": "e3-pers-analysis", "exp": "E3", "delay_h": 12, "persist_rows": true, "n": 200, "beliefs": ["B0", "B4", "B5"]},
+    {"id": "e3-pers-L0", "exp": "E3", "delay_h": 12, "persist_rows": true, "lag_d": 0, "n": 200, "beliefs": ["B0", "B4", "B5"]},
+    {"id": "e3-pers-L1", "exp": "E3", "delay_h": 12, "persist_rows": true, "lag_d": 1, "n": 200, "beliefs": ["B0", "B4", "B5"]},
+    {"id": "e3-pers-L2", "exp": "E3", "delay_h": 12, "persist_rows": true, "lag_d": 2, "n": 200, "beliefs": ["B0", "B4", "B5"]}
+  ],
+  "seeds": {"E2": "980000 + r", "E3": "990000 + r", "bootstrap": 20261028},
+  "analysis": {
+    "H2": "cell e2-G3-d12: mean of B4 - B2 success, CI by bootstrap over scenarios (2000); lower bound > 0 and Holm rejection within H1-H4",
+    "H3": "(B4 - B0)|e3-d24 - (B4 - B0)|e3-d2, scenarios resampled jointly; same rule",
+    "interim": "until H4 exists, report raw p and Bonferroni alpha/4 = 0.0125",
+    "descriptive": "all other cells and contrasts; entropy decomposition dH_pos / dH_neg per episode"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "experiment": "E1",
+  "registered": "2026-10-28",
+  "doc": "02 sec 6.1 (H1 = B4 vs B1, n = 800, user decision 2026-10-27), sec 6.2, sec 6.5; this file is the frozen plan",
+  "dataset": {
+    "name": "LASER (locked test set, Tier R-test)",
+    "clusters_file": "results/laser_m0/clusters_v0.jsonl",
+    "clusters_sha256_from": "results/laser_m0/counts.json",
+    "filter": {"G": 3, "D": 12, "r0_max_km": 2.0},
+    "n_confirm": 800,
+    "n_desc": 200,
+    "desc_is_first_of_confirm": true,
+    "sample_seed": 20261028,
+    "window_h": 15
+  },
+  "forcing": {
+    "current": ["/home/ubuntu-a/data/spb-gate0/raw/forcing/multiobs_gom_2016-01-15_2016-05-05.nc", "d4daf5ab32295ed08271a32fe2037a4895be9ef6b434e974495a90ad4844bd89", "uo", "vo"],
+    "wind": ["/home/ubuntu-a/data/spb-gate0/raw/forcing/wind_l4_gom_2016-01-15_2016-05-05.nc", "c85648373fba9b9a61313405d670b00b4fa741a8a89ec3844e6e05ab9f48f3ce", "eastward_wind", "northward_wind"],
+    "glorys": ["/home/ubuntu-a/data/spb-gate0/raw/forcing/glorys12_gom_2016.nc", "manifest", "uo", "vo", -43200.0]
+  },
+  "model": {
+    "from": "results/pilot/setup.json (GLAD dev fit: sigma_b, tau_b, nominal D)",
+    "sigma0_m": 2000.0,
+    "sigma_eps_m": "pooled per-axis sd of the selected clusters about their centroid at t0 (structural, t0 only)",
+    "lam_mean": 0.0, "lam_sd": 0.005, "phi_mean_deg": 0.0, "phi_sd_deg": 15.0,
+    "class_lam_offset": [0.0, 0.017],
+    "class_rule": "id prefix L/M drogued = 0, U/V undrogued = 1 (LASER ReadMe); offset 0.017 U10 from Haza et al. 2019 (JGR Oceans, doi:10.1029/2018JC014813): undrogued minus drogued ~1.65-1.7 % U10"
+  },
+  "beliefs": {
+    "B0": {"cls": "NestedPF", "mode": "fixed"},
+    "B1": {"cls": "NestedPF", "mode": "fixed", "diffusion_m2s": 3000.0},
+    "B2": {"cls": "NestedPF", "mode": "independent", "M": 64, "N": 32, "n_mh": 10},
+    "B3": {"cls": "NestedPF", "mode": "shared", "M": 64, "N": 32, "n_mh": 10, "sigma_nu": 0.0},
+    "B4": {"cls": "NestedPF", "mode": "shared", "M": 64, "N": 32, "n_mh": 10, "sigma_nu": 0.005},
+    "B5": {"cls": "NestedPF", "mode": "oracle"},
+    "B6": {"cls": "BackwardReseedPF", "diffusion_m2s": 3000.0},
+    "B7": {"cls": "EnsembleMixPF", "diffusion_m2s": 3000.0}
+  },
+  "runs": [
+    {"set": "confirm", "planner": "anchor", "beliefs": ["B1", "B4", "B0"], "n": "n_confirm"},
+    {"set": "desc", "planner": "anchor", "beliefs": ["B2", "B3", "B5", "B6", "B7"], "n": "n_desc"},
+    {"set": "desc", "planner": "pvf-greedy", "beliefs": "all", "n": "n_desc"},
+    {"set": "desc", "planner": "aco-search", "beliefs": "all", "n": "n_desc"},
+    {"set": "desc", "planner": "sector-search", "beliefs": "all", "n": "n_desc"},
+    {"set": "desc", "planner": "sector-search-reloc", "beliefs": "all", "n": "n_desc"},
+    {"set": "desc", "planner": "expanding-square", "beliefs": "all", "n": "n_desc"},
+    {"set": "desc", "planner": "expanding-square-reloc", "beliefs": "all", "n": "n_desc"},
+    {"set": "desc", "planner": "oracle-target", "beliefs": ["B0"], "n": "n_desc"}
+  ],
+  "seeds": {"lkp": "default_rng([20261028, k])", "eval": "970000 + k"},
+  "analysis": {
+    "H1": "anchor planner, n_confirm episodes: mean of B4 - B1 success_rate, 95% CI by bootstrap over t0 UTC days (2000, seed 20261028); confirmed if the Holm-adjusted test within H1-H4 rejects and the CI lower bound > 0",
+    "secondary": "B4 - B0 (same episodes), TTD, complete rescue, survival score: descriptive",
+    "descriptive": "all other cells; H5 (mixed clusters) descriptive",
+    "bugs_after_unlock": "fix, rerun all affected cells, disclose in the paper (02 sec 6.5)"
+  }
+}

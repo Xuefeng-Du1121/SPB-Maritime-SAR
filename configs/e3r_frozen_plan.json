@@ -1,0 +1,25 @@
+{
+  "name": "E3-R: persistence forecast on Tier R (Gulf of Mexico), frozen 2026-11-08 before any run",
+  "why": "E3 persistence cells on Tier S (East China Sea) were not interpretable (frozen tidal phase; tide 60-90% of the flow, outside 57-64%). In the Gulf of Mexico the tidal part of the product is ~1.6% of the flow at the LASER LKPs (median rms 0.004 vs 0.216 m/s), so a naive persistence forecast is meaningful there.",
+  "forecast": "beliefs and the search-region centre see the current product frozen at t0 - L (TierREnv forecast_lag_s = L); the truth is the recorded tracks in every cell; wind = analysis wind in every cell; priors unchanged (E1 setup for LASER, pilot setup for GLAD)",
+  "cells": [
+    {"id": "an", "lag_d": null},
+    {"id": "L0", "lag_d": 0},
+    {"id": "L1", "lag_d": 1},
+    {"id": "L2", "lag_d": 2}
+  ],
+  "datasets": {
+    "laser": "E1 selection (configs/e1_frozen_plan.json, same build and mu0), first 200 episodes = E1 desc set; eval seed E1 EVAL_SEED + index; forcing 2016",
+    "glad": "the 151 pilot episodes (scripts/pilot_glad.episodes, 6 h and 12 h delays), target_class 0; forcing 2012; dev data, secondary"
+  },
+  "beliefs": ["B0", "B1", "B3", "B4"],
+  "belief_specs": "configs/e1_frozen_plan.json beliefs (B1 D = 3000 m2/s, B3/B4 M64 N32 n_mh 10)",
+  "planner": "anchor",
+  "primary": "LASER cell L1: B4 - B1 success rate, launch-day bootstrap (2000), one-sided p, alpha 0.05; single test, outside the H1-H4 Holm family",
+  "secondary": "all other (dataset, cell) contrasts B4-B1, B4-B0, B3-B1, B1-B0 and TTD, descriptive",
+  "rules": [
+    "cells with truth outside the search region at search start > 10% are flagged and not pooled",
+    "sanity: LASER cell 'an' must reproduce the E1 rows (same episode, belief, seed) exactly; any mismatch is reported",
+    "diagnostic per (dataset, cell): rms of recorded centroid velocity minus forecast current over [t0, t0 + delay]"
+  ]
+}

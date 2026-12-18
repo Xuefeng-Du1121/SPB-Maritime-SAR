@@ -1,0 +1,30 @@
+{
+  "experiment": "E7 (learned residual, H7 exploratory)",
+  "registered": "2026-11-05",
+  "doc": "02 sec 6.2, sec 6.5 (E7 execution rules)",
+  "delay_h": 12,
+  "ppo": {"updates": 800, "rollout": 256, "anchor_strength": 4.0, "anchor_angle_deg": 30.0,
+          "note": "the anchor paper's anchor-ang30 settings; every other trainer default unchanged (commnet, centralized critic, hidden 128, lr 3e-4 linear decay)"},
+  "train_beliefs": {
+    "B0": {"mode": "fixed"},
+    "B4": {"mode": "shared", "M": 64, "N": 32, "n_mh": 10, "sigma_nu": 0.005}
+  },
+  "train_truth": "IncidentModel() defaults (Tier S, as E2/E3)",
+  "seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+  "device": "cpu (the 2-update smoke took 82 s on CPU and 89 s on CUDA: the Tier S simulation, not the network, is the cost; up to 8 runs in parallel, one thread each)",
+  "stage_A": {
+    "what": "the anchor paper's 10 anchor-ang30 residual checkpoints (runs/complete-paper-v3/ckpt-map.json in peva-phys-residual), trained in the anchor simulator with its nominal belief, evaluated on LASER",
+    "eval_beliefs": ["B0", "B1", "B4"]
+  },
+  "stage_B": {
+    "what": "residuals retrained on Tier S with train belief B0 or B4 (seeds 0-9), evaluated on LASER",
+    "eval": "each checkpoint with eval belief B0 and B4 (2 x 2 train x eval)"
+  },
+  "eval": {
+    "episodes": "the first 100 E1 confirmatory LASER episodes (already unlocked), E1 model and seeds (eval 970000 + k)",
+    "policy": "deterministic mean action, learned CommNet messages through env.exchange_messages, as tools/eval_misspec.py",
+    "zero_residual": "network-free anchor with the same belief = E1 rows of the same episodes (identical seeds), paired",
+    "beliefs": "E1 definitions (B0, B1, B4 of configs/e1_frozen_plan.json)"
+  },
+  "analysis": "per arm: mean over seeds of success; residual - zero-residual paired by episode, CI by bootstrap over days with seeds averaged within episode (seed 20261105); no direction registered"
+}

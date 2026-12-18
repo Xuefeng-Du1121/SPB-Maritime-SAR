@@ -1,0 +1,28 @@
+{
+ "experiment": "E-REV (revision analyses for Ocean Engineering review items M5 and M6)",
+ "registered": "2026-11-09",
+ "doc": "review items M5 (product error instead of analysis) and M6 (PVF-greedy under B3 vs B4); both run on the E1 descriptive LASER set (first 200 of the confirm set), same episodes, build and evaluation seeds as E1",
+ "dataset": "LASER, E1 selection, first 200 incidents (E1 desc set)",
+ "seeds": {"eval": "E1: 970000 + index", "bootstrap": 20261109},
+ "m5": {
+  "question": "does the gain of SPB hold when the beliefs see an independent current product (GLORYS12 daily means) instead of the MULTIOBS analysis?",
+  "forecast": "GLORYS12 cmems_mod_glo_phy_my_0.083deg_P1D-m surface uo/vo (results of E1 forcing manifest), daily means stamped 00:00 used with a time shift of -43200 s (centred on 12:00); wind unchanged (L4 analysis); truth = recorded tracks; the search region is centred on the GLORYS forecast of the LKP",
+  "planner": "anchor",
+  "beliefs": ["B0", "B1", "B2", "B3", "B4"],
+  "primary": "B4 - B1 success rate, paired, 95% CI by bootstrap over t0 days (2000); one-sided p < 0.05; single test outside the Holm family",
+  "diagnostic": "forecast_rms: rms of recorded centroid velocity minus the GLORYS current at the centroid over [t0, t0 + delay], as E3-R",
+  "flag": "outside_at_start > 0.10 -> flagged, reported, not interpreted"
+ },
+ "m6": {
+  "question": "does PVF-greedy switch between near-tied value peaks more often under B4 than under B3?",
+  "planner": "pvf-greedy (ParamGreedy(5000 m, max(1.5 r_s, cell)) as E1), instrumented without changing actions",
+  "beliefs": ["B3", "B4"],
+  "metrics": {
+   "switch_rate": "per UAV, number of steps at which the selected grid cell changes to a cell more than 2 km away from the previous selection, per UAV-hour, until the end of the episode",
+   "turn_deg": "mean absolute change of heading per UAV-step (degrees)",
+   "top2_ratio": "mean over steps of the second-highest over the highest value of the field available to the first UAV (flatness)"
+  },
+  "analysis": "paired B4 - B3 differences of each metric, 95% CI by bootstrap over t0 days (2000); descriptive",
+  "sanity": "success_rate and detected_at must equal the E1 pvf-greedy rows of the same incidents and beliefs"
+ }
+}

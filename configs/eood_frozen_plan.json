@@ -1,0 +1,28 @@
+{
+  "name": "E-OOD: Tier R-OOD cross-basin chance pairs (GDP hourly), frozen 2026-11-08 before any OOD run",
+  "why": "Tier R so far is the Gulf of Mexico only (GLAD dev, LASER test). E-OOD asks whether the SPB gain transfers to other basins with priors fitted on GLAD and never retuned.",
+  "data": {
+    "source": "GDP hourly v2.01.1 (doi 10.25921/x46c-3620), frozen copy spb-gate0/raw/gdp (manifest zmetadata_sha256 d842845f...)",
+    "pairs": "spb-gate0/results/gdp_m0/pairs_v0.jsonl (structural: GPS, drogued, gap <= 3 h, on-hour, r0 <= 2 km, continuous over [t0, t0 + 15 h])",
+    "basins": "spb-gate0/results/ood_m0/windows.json: kuroshio (135-160E, 28-42N) and gulfstream (80-50W, 25-45N), chosen on unique-pair and launch-day counts only, away from the Gulf of Mexico (GLAD/LASER) and the East China Sea (Tier S)",
+    "episodes": "one per unique drifter pair at its first valid t0; G = 2; hourly fixes t0 .. t0 + 15 h (all 16 required); delay 12 h; tail 3 h",
+    "looked_at_before_freezing": "pair positions, t0 and counts only; no residuals, no forecast errors, no runs"
+  },
+  "forcing": "per-window subsets in spb-gate0/raw/forcing/ood (same products as Tier R: MULTIOBS cmems_obs-mob_glo_phy-cur_my_0.25deg_PT1H-i v202411 uo/vo at 0 m; WIND L4 cmems_obs-wind_glo_phy_my_l4_0.125deg_PT1H v202211), each hash-checked against its manifest",
+  "known_deviation": "GDP SVP drogues are centred at 15 m, CARTHE (GLAD/LASER) at ~0.5 m. The forecast is the 0 m product as in Tier R; the vertical-shear error is part of the shared forecast error the beliefs must absorb. Disclosed, not corrected.",
+  "model": "results/pilot/setup.json model (GLAD fit: sigma_b, tau_b, nominal D; sigma0 2000 m) with sigma_eps = pooled per-axis sd of the OOD pairs about their centroid at t0 (structural, t0 only) and class_lam_offset [0.0] (all drogued); nothing refit on OOD",
+  "mu0": "pair centroid at t0 + N(0, sigma0^2 I), rng [20261108, global index]",
+  "config": "configs/formal-ocean-forcing-inventory-v1.json config with n_targets = 2 (region 40 km, dt 30 s, 3 h mission)",
+  "beliefs": ["B0", "B1", "B2", "B3", "B4", "B5"],
+  "belief_specs": "configs/e1_frozen_plan.json beliefs (B1 D = 3000 m2/s; B2/B3/B4 M64 N32 n_mh 10; B4 sigma_nu 0.005)",
+  "planner": "anchor (network-free, theta 30)",
+  "replicates": "5 eval seeds per episode: 990000 + 10 * global index + rep (detection and false-alarm randomness; the truth is the recorded tracks in every replicate)",
+  "primary": "pooled over unflagged basins: B4 - B1 success rate; mean over episode-replicates; bootstrap (2000) over (basin, launch day) clusters; one-sided p, alpha 0.05; single test outside the H1-H4 Holm family",
+  "secondary": "per basin and pooled: B4-B0, B4-B2, B3-B1, B4-B3, B5-B4 success rate and B4-B1 TTD; descriptive",
+  "rules": [
+    "a basin with truth outside the search region at search start > 10% is flagged and not pooled; if both are flagged the primary is reported as not interpretable",
+    "every episode must have all 16 hourly fixes for both drifters, else the build stops (no silent drop)",
+    "diagnostic per basin: rms of recorded pair-centroid velocity minus forecast current over [t0, t0 + delay], to compare difficulty with the Gulf of Mexico (E3-R forecast_rms)",
+    "diagnostic per basin: land / clamped forcing queries from the field samplers"
+  ]
+}

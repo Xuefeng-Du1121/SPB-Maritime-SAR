@@ -1,0 +1,26 @@
+{
+  "experiment": "E4 (transfer vs Proposition 1, H4)",
+  "registered": "2026-11-03",
+  "doc": "02 sec 6.1 (H4 amended to TOST before any E4 data), sec 6.5 (E4 execution rules)",
+  "planner": "anchor (theta 30 deg, alpha 4, peaks = G = 3)",
+  "delay_h": 6,
+  "n_per_cell": 150,
+  "seeds": {"episodes": "1000000 + r", "mc": "2000000 + 1000 * scenario + d", "bootstrap": 20261103},
+  "scenarios": "16 anchor-paper scenarios, rows[r mod 16]",
+  "beliefs": {
+    "B4": {"mode": "shared", "M": 64, "N": 32, "n_mh": 10, "sigma_nu": 0.005, "role": "confirmatory"},
+    "B3": {"mode": "shared", "M": 64, "N": 32, "n_mh": 10, "sigma_nu": 0.0, "role": "descriptive"}
+  },
+  "cells": [
+    {"id": "e4-eps0.25", "sigma_eps_m": 250.0},
+    {"id": "e4-eps0.5", "sigma_eps_m": 500.0},
+    {"id": "e4-eps1", "sigma_eps_m": 1000.0},
+    {"id": "e4-eps2", "sigma_eps_m": 2000.0},
+    {"id": "e4-eps4", "sigma_eps_m": 4000.0},
+    {"id": "e4-smallS", "sigma_eps_m": 1000.0, "sigma0_m": 500.0, "sigma_b_mps": 0.03}
+  ],
+  "event": "first step with exactly one new confirmation and >= 1 target still undetected; before = after negative evidence, before the positive update; after = after positive update, recompute and resampling",
+  "metric": "reduction = 1 - sum e_after / sum e_before, e = sum over remaining targets of |posterior mean - truth|^2",
+  "prediction": "rho_hat = S^2 / ((S + I)(S + I + R)), R = (50 m)^2; S, I per axis by Monte Carlo of the truth at T = delay + mean event time of the cell's B4 episodes (16 scenarios x 25 draws)",
+  "H4": "OLS of the 6 cell reductions (B4) on rho_hat with intercept; slope CI by bootstrap of scenarios within cells (2000); equivalence if the 90% CI lies in [0.8, 1.25] (TOST, alpha 0.05 by Holm after H1-H3); also report whether the 95% CI contains 1"
+}
