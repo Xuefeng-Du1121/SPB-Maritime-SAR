@@ -1,0 +1,276 @@
+{
+  "config": {
+    "region_m": 40000.0,
+    "n_uavs": 6,
+    "n_targets": 3,
+    "dt_s": 30.0,
+    "horizon_s": 10800.0,
+    "speed_mps": 20.0,
+    "sensing_m": 500.0,
+    "survival_tau_s": 9000.0,
+    "detection_p": 0.85,
+    "packet_drop": 0.1,
+    "radio_range_m": 10000.0,
+    "payload_budget_bytes": 64,
+    "header_bytes": 16,
+    "particles": 2000,
+    "prior_sigma_m": 3000.0,
+    "diffusion_m2s": 2.0,
+    "windage": 0,
+    "forecast_bias_mps": 0.0,
+    "clutter_mean": 0.2,
+    "position_noise_m": 50.0,
+    "step_cost": 0.0,
+    "grid_side": 20,
+    "coverage_mode": "intensity"
+  },
+  "scenarios": [
+    {
+      "id": "train-jan01-area0",
+      "split": "train",
+      "origin_lonlat": [
+        125,
+        30
+      ],
+      "start_utc": 1514764800
+    },
+    {
+      "id": "train-jan01-area1",
+      "split": "train",
+      "origin_lonlat": [
+        125.5,
+        30.5
+      ],
+      "start_utc": 1514764800
+    },
+    {
+      "id": "train-jan02-area0",
+      "split": "train",
+      "origin_lonlat": [
+        125,
+        30
+      ],
+      "start_utc": 1514851200
+    },
+    {
+      "id": "train-jan02-area1",
+      "split": "train",
+      "origin_lonlat": [
+        125.5,
+        30.5
+      ],
+      "start_utc": 1514851200
+    },
+    {
+      "id": "train-jan03-area0",
+      "split": "train",
+      "origin_lonlat": [
+        125,
+        30
+      ],
+      "start_utc": 1514937600
+    },
+    {
+      "id": "train-jan03-area1",
+      "split": "train",
+      "origin_lonlat": [
+        125.5,
+        30.5
+      ],
+      "start_utc": 1514937600
+    },
+    {
+      "id": "train-jan04-area0",
+      "split": "train",
+      "origin_lonlat": [
+        125,
+        30
+      ],
+      "start_utc": 1515024000
+    },
+    {
+      "id": "train-jan04-area1",
+      "split": "train",
+      "origin_lonlat": [
+        125.5,
+        30.5
+      ],
+      "start_utc": 1515024000
+    },
+    {
+      "id": "train-jan05-area0",
+      "split": "train",
+      "origin_lonlat": [
+        125,
+        30
+      ],
+      "start_utc": 1515110400
+    },
+    {
+      "id": "train-jan05-area1",
+      "split": "train",
+      "origin_lonlat": [
+        125.5,
+        30.5
+      ],
+      "start_utc": 1515110400
+    },
+    {
+      "id": "train-jan06-area0",
+      "split": "train",
+      "origin_lonlat": [
+        125,
+        30
+      ],
+      "start_utc": 1515196800
+    },
+    {
+      "id": "train-jan06-area1",
+      "split": "train",
+      "origin_lonlat": [
+        125.5,
+        30.5
+      ],
+      "start_utc": 1515196800
+    },
+    {
+      "id": "validation-jan12",
+      "split": "validation",
+      "origin_lonlat": [
+        127,
+        29
+      ],
+      "start_utc": 1515715200
+    },
+    {
+      "id": "validation-jan13",
+      "split": "validation",
+      "origin_lonlat": [
+        127,
+        29
+      ],
+      "start_utc": 1515801600
+    },
+    {
+      "id": "test-jan22",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1516579200
+    },
+    {
+      "id": "test-jan23",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1516665600
+    },
+    {
+      "id": "test-jan09",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1515456000.0
+    },
+    {
+      "id": "test-jan10",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1515542400.0
+    },
+    {
+      "id": "test-jan16",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1516060800.0
+    },
+    {
+      "id": "test-jan17",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1516147200.0
+    },
+    {
+      "id": "test-jan20",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1516406400.0
+    },
+    {
+      "id": "test-jan21",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1516492800.0
+    },
+    {
+      "id": "test-jan24",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1516752000.0
+    },
+    {
+      "id": "test-jan25",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1516838400.0
+    },
+    {
+      "id": "test-jan29",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1517184000.0
+    },
+    {
+      "id": "test-jan30",
+      "split": "test",
+      "origin_lonlat": [
+        132,
+        28
+      ],
+      "start_utc": 1517270400.0
+    }
+  ],
+  "selection_rule": "E7-A: build the specification of the extended test set (test12) BEFORE any result on it exists.\n\nRule copied from the frozen inventory's two test scenarios: same area (origin 132.0E, 28.0N),\nstart 00:00 UTC, one scenario per date. The two original test dates come first, so they keep\ncase indices 0 and 1 and hence their evaluation seeds (820000 + 1000 * case + repeat).\nTrain and validation rows are copied unchanged so the split-disjointness audit is re-run.\n",
+  "new_test_days": [
+    9,
+    10,
+    16,
+    17,
+    20,
+    21,
+    24,
+    25,
+    29,
+    30
+  ]
+}
