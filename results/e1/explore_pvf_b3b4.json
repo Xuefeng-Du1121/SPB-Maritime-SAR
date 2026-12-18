@@ -1,0 +1,379 @@
+{
+ "summary": {
+  "B3": {
+   "spread_km": 11.933804137165811,
+   "pvf_max_frac": 0.024347932890556177,
+   "goal_to_target_km": 13.006949144991347,
+   "success": 0.7833333333333333
+  },
+  "B4": {
+   "spread_km": 12.394382627434599,
+   "pvf_max_frac": 0.017428365131130902,
+   "goal_to_target_km": 12.903317345478234,
+   "success": 0.31666666666666665
+  },
+  "reproduces_e1": true
+ },
+ "rows": [
+  {
+   "index": 0,
+   "belief": "B3",
+   "spread_km": 13.644111582868666,
+   "pvf_max_frac": 0.020295776725220323,
+   "goal_to_target_km": 8.170877952370619,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 0,
+   "belief": "B4",
+   "spread_km": 12.066181006491114,
+   "pvf_max_frac": 0.016817070040692602,
+   "goal_to_target_km": 5.526762282592851,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 1,
+   "belief": "B3",
+   "spread_km": 11.986505893290369,
+   "pvf_max_frac": 0.021394009075430227,
+   "goal_to_target_km": 10.167982272407079,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 1,
+   "belief": "B4",
+   "spread_km": 12.75099385548148,
+   "pvf_max_frac": 0.023875080407209273,
+   "goal_to_target_km": 8.093347152602409,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 2,
+   "belief": "B3",
+   "spread_km": 11.007688103283169,
+   "pvf_max_frac": 0.019539285289805225,
+   "goal_to_target_km": 15.451711189924296,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 2,
+   "belief": "B4",
+   "spread_km": 13.383285390736832,
+   "pvf_max_frac": 0.010219487682268736,
+   "goal_to_target_km": 15.747343360421562,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 3,
+   "belief": "B3",
+   "spread_km": 11.602046905180986,
+   "pvf_max_frac": 0.02273570296941207,
+   "goal_to_target_km": 11.929339860135215,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 3,
+   "belief": "B4",
+   "spread_km": 11.50229316691948,
+   "pvf_max_frac": 0.019052116869356765,
+   "goal_to_target_km": 5.674337932747512,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 4,
+   "belief": "B3",
+   "spread_km": 13.116670925770993,
+   "pvf_max_frac": 0.01685566569828051,
+   "goal_to_target_km": 18.9597593965114,
+   "success": 0.3333333333333333,
+   "matches_e1": true
+  },
+  {
+   "index": 4,
+   "belief": "B4",
+   "spread_km": 13.223661277270978,
+   "pvf_max_frac": 0.010755757439899583,
+   "goal_to_target_km": 22.15117237923695,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 5,
+   "belief": "B3",
+   "spread_km": 11.784553408106397,
+   "pvf_max_frac": 0.028605243678535196,
+   "goal_to_target_km": 16.236273888588315,
+   "success": 0.6666666666666666,
+   "matches_e1": true
+  },
+  {
+   "index": 5,
+   "belief": "B4",
+   "spread_km": 13.230918881844266,
+   "pvf_max_frac": 0.013967011699693365,
+   "goal_to_target_km": 21.994786089205462,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 6,
+   "belief": "B3",
+   "spread_km": 11.204670791074932,
+   "pvf_max_frac": 0.03352717566740079,
+   "goal_to_target_km": 11.950157477567505,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 6,
+   "belief": "B4",
+   "spread_km": 12.12407344176043,
+   "pvf_max_frac": 0.01703057901915641,
+   "goal_to_target_km": 12.635047634754622,
+   "success": 0.6666666666666666,
+   "matches_e1": true
+  },
+  {
+   "index": 7,
+   "belief": "B3",
+   "spread_km": 12.608585965631717,
+   "pvf_max_frac": 0.025749249202720752,
+   "goal_to_target_km": 5.7571281445583224,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 7,
+   "belief": "B4",
+   "spread_km": 12.818395248511681,
+   "pvf_max_frac": 0.012334934174990793,
+   "goal_to_target_km": 3.739597877162631,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 8,
+   "belief": "B3",
+   "spread_km": 11.416249534955371,
+   "pvf_max_frac": 0.023730822479032188,
+   "goal_to_target_km": 18.01275491979567,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 8,
+   "belief": "B4",
+   "spread_km": 12.744515803646237,
+   "pvf_max_frac": 0.019078548112831252,
+   "goal_to_target_km": 13.404743550556814,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 9,
+   "belief": "B3",
+   "spread_km": 12.026071314400678,
+   "pvf_max_frac": 0.023816201551478903,
+   "goal_to_target_km": 9.745570637003164,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 9,
+   "belief": "B4",
+   "spread_km": 12.619239787345544,
+   "pvf_max_frac": 0.01754075025406937,
+   "goal_to_target_km": 10.664893300720962,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 10,
+   "belief": "B3",
+   "spread_km": 12.177596212965693,
+   "pvf_max_frac": 0.023120947604324836,
+   "goal_to_target_km": 6.460084612216818,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 10,
+   "belief": "B4",
+   "spread_km": 11.823660296344023,
+   "pvf_max_frac": 0.019962190165780564,
+   "goal_to_target_km": 5.276244493108678,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 11,
+   "belief": "B3",
+   "spread_km": 10.75852534984552,
+   "pvf_max_frac": 0.022291919481880522,
+   "goal_to_target_km": 27.894698051758926,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 11,
+   "belief": "B4",
+   "spread_km": 12.630332022855058,
+   "pvf_max_frac": 0.017707587291826515,
+   "goal_to_target_km": 27.792763470390568,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 12,
+   "belief": "B3",
+   "spread_km": 12.460990264821579,
+   "pvf_max_frac": 0.02354343430918329,
+   "goal_to_target_km": 20.649900006993455,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 12,
+   "belief": "B4",
+   "spread_km": 12.565687247606087,
+   "pvf_max_frac": 0.016236130562920524,
+   "goal_to_target_km": 22.499017306166813,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 13,
+   "belief": "B3",
+   "spread_km": 13.15983498869776,
+   "pvf_max_frac": 0.021943926071877375,
+   "goal_to_target_km": 6.395176334250746,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 13,
+   "belief": "B4",
+   "spread_km": 11.671264762107555,
+   "pvf_max_frac": 0.019487785270194905,
+   "goal_to_target_km": 6.85470356578514,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 14,
+   "belief": "B3",
+   "spread_km": 11.81435966222526,
+   "pvf_max_frac": 0.02728233713837831,
+   "goal_to_target_km": 16.049845828286564,
+   "success": 0.6666666666666666,
+   "matches_e1": true
+  },
+  {
+   "index": 14,
+   "belief": "B4",
+   "spread_km": 11.512688342748332,
+   "pvf_max_frac": 0.015563447187415771,
+   "goal_to_target_km": 18.981608745946016,
+   "success": 0.6666666666666666,
+   "matches_e1": true
+  },
+  {
+   "index": 15,
+   "belief": "B3",
+   "spread_km": 11.013315401747851,
+   "pvf_max_frac": 0.031831349698508433,
+   "goal_to_target_km": 5.661124011557981,
+   "success": 0.3333333333333333,
+   "matches_e1": true
+  },
+  {
+   "index": 15,
+   "belief": "B4",
+   "spread_km": 11.734640383493067,
+   "pvf_max_frac": 0.021760666790910765,
+   "goal_to_target_km": 6.382557439331723,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 16,
+   "belief": "B3",
+   "spread_km": 11.790948284782273,
+   "pvf_max_frac": 0.02367104622083515,
+   "goal_to_target_km": 15.60225614174397,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 16,
+   "belief": "B4",
+   "spread_km": 12.85860214749097,
+   "pvf_max_frac": 0.01693109761727751,
+   "goal_to_target_km": 15.883230709168789,
+   "success": 0.0,
+   "matches_e1": true
+  },
+  {
+   "index": 17,
+   "belief": "B3",
+   "spread_km": 11.319014876330824,
+   "pvf_max_frac": 0.029034267397241,
+   "goal_to_target_km": 8.059562740481386,
+   "success": 0.6666666666666666,
+   "matches_e1": true
+  },
+  {
+   "index": 17,
+   "belief": "B4",
+   "spread_km": 12.142241576340036,
+   "pvf_max_frac": 0.019804419077799385,
+   "goal_to_target_km": 7.901547409317536,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 18,
+   "belief": "B3",
+   "spread_km": 12.243649026263453,
+   "pvf_max_frac": 0.02665254807437222,
+   "goal_to_target_km": 14.683773961809413,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 18,
+   "belief": "B4",
+   "spread_km": 12.578324527989308,
+   "pvf_max_frac": 0.02234693409394903,
+   "goal_to_target_km": 12.653370121959203,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 19,
+   "belief": "B3",
+   "spread_km": 11.54069425107276,
+   "pvf_max_frac": 0.021337749477206156,
+   "goal_to_target_km": 12.301005471866073,
+   "success": 1.0,
+   "matches_e1": true
+  },
+  {
+   "index": 19,
+   "belief": "B4",
+   "spread_km": 11.906653381709466,
+   "pvf_max_frac": 0.018095708864374907,
+   "goal_to_target_km": 14.209272088388415,
+   "success": 0.0,
+   "matches_e1": true
+  }
+ ]
+}
