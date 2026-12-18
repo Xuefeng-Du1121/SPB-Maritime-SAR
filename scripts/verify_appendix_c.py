@@ -132,11 +132,45 @@ def check1_and_check3():
         by_b[r["belief"]][r["index"]].append(r["success_rate"])
     k_idxs = sorted(ood_eps)
     k_days = [ood_eps[i]["day"] for i in k_idxs]
-    print(f"\nKuroshio Extension (N={len(k_idxs)} scenarios, 5 reps/scenario averaged):")
+    # Kuroshio drifter-connected components
+    kp = {i: i for i in k_idxs}
+    def kfind(x):
+        while kp[x] != x:
+            kp[x] = kp[kp[x]]
+            x = kp[x]
+        return x
+    kd2e = collections.defaultdict(list)
+    for i in k_idxs:
+        for d in ood_eps[i]["ids"]:
+            kd2e[d].append(i)
+    for lst in kd2e.values():
+        for e in lst[1:]:
+            ra, rb = kfind(lst[0]), kfind(e)
+            if ra != rb:
+                kp[ra] = rb
+    k_comps = [kfind(i) for i in k_idxs]
+    print(f"\nKuroshio Extension (N={len(k_idxs)} scenarios, 5 reps/scenario averaged, K_comp={len(set(k_comps))}):")
     for lbl, ba, bb in [("B4-B1", "B4", "B1"), ("B3-B2 (pure sharing)", "B3", "B2"), ("B4-B3 (hier leeway)", "B4", "B3")]:
         diff = np.array([np.mean(by_b[ba][i]) - np.mean(by_b[bb][i]) for i in k_idxs])
         m, lo, hi, K = cluster_boot(diff, k_days)
         print(f"  {lbl:22s}: mean={m:+.3f}, 95% day-block CI=[{lo:+.3f}, {hi:+.3f}] (K={K})")
+        if lbl == "B4-B1":
+            mc, loc, hic, Kc = cluster_boot(diff, k_comps)
+            print(f"  {'B4-B1 (components)':22s}: mean={mc:+.3f}, 95% comp CI     =[{loc:+.3f}, {hic:+.3f}] (K={Kc})")
+
+    # Tier S G=3 decomposition
+    e2_runs = [json.loads(l) for l in (ROOT / "results/e2e3/runs.jsonl").open()]
+    g3 = collections.defaultdict(dict)
+    for r in e2_runs:
+        if r["cell"] == "e2-G3-d12":
+            g3[r["belief"]][(r["scenario"], r["rep"])] = r["success_rate"]
+    common = sorted(set(g3["B2"]) & set(g3["B3"]) & set(g3["B4"]))
+    t_days = [k[0].split("-")[1] for k in common]
+    print(f"\nTier S G=3 (N={len(common)}, K_days={len(set(t_days))}):")
+    for lbl, ba, bb in [("B3-B2 (pure sharing)", "B3", "B2"), ("B4-B3 (hier leeway)", "B4", "B3")]:
+        diff = np.array([g3[ba][k] - g3[bb][k] for k in common])
+        m, lo, hi, K = cluster_boot(diff, t_days)
+        print(f"  {lbl:22s}: mean={m:+.4f}, 95% CI=[{lo:+.4f}, {hi:+.4f}] (K={K})")
 
 
 def check2_refpost():
@@ -199,6 +233,45 @@ def check2_refpost():
             covs.append(np.mean(np.einsum("ni,ij,nj->n", dr, inv_c, dr) <= CHI2_90))
         bias = np.linalg.norm(np.mean(mu2s, axis=0) - mu2_ref)
         print(f"  {name:24s}: ref_sd={sd_ref:6.1f} m | |bias|={bias:5.1f} m ({100*bias/sd_ref:.2f}%) | width={np.mean(sds)/sd_ref:.3f} | 90%_mass={100*np.mean(covs):.1f}%")
+
+    # Row 5: Strong sharing (0.985), edge + prior historical miss sweep
+    kappa = 0.985
+    y1 = np.array([2300.0, 0.90 * r_s])
+    miss_sw = SegmentSweep(np.array([[2300.0, -500.0]]), np.array([[2300.0, 2500.0]]), p_d, r_s)
+    rng_is = np.random.default_rng(202)
+    x1 = y1 + rng_is.normal(0.0, sigma_y, (1_000_000, 2))
+    qh = q_foot(x1)
+    psi_sd = np.sqrt(kappa * (1.0 - kappa) * V_tot)
+    sig_s, sig_i = np.sqrt(kappa * V_tot), np.sqrt((1.0 - kappa) * V_tot)
+    psi = kappa * x1 + rng_is.normal(0.0, psi_sd, (1_000_000, 2))
+    x2_all = psi + rng_is.normal(0.0, sig_i, (1_000_000, 2))
+    lw = -0.5 * (x1 ** 2).sum(-1) / V_tot + miss_sw.log_miss(x1) + miss_sw.log_miss(x2_all)
+    w_all = qh * np.exp(lw - lw.max())
+    w_all /= w_all.sum()
+    mu2_ref = w_all @ x2_all
+    d2_ref = x2_all - mu2_ref
+    cov2_ref = (d2_ref * w_all[:, None]).T @ d2_ref
+    sd_ref = np.sqrt(0.5 * np.trace(cov2_ref))
+    x2_ref = x2_all[rng_ref.choice(len(x2_all), size=5000, p=w_all)]
+    rng = np.random.default_rng(42)
+    mu2s, sds, covs = [], [], []
+    for _ in range(400):
+        psi_f = rng.normal(0.0, sig_s, (64, 2))
+        X = psi_f[:, None, None, :] + rng.normal(0.0, sig_i, (64, 2, 32, 2))
+        b = NestedBelief.from_samples(X, Z=psi_f.copy(), S=None, store_paths=True)
+        b.update_negative(miss_sw)
+        update_positive(b, g=0, y=y1, R=R, rng=rng, scheme="A", recompute=True, update_z=True)
+        x2, w2, _ = b.particles(1)
+        m2 = w2 @ x2
+        d2 = x2 - m2
+        c2 = (d2 * w2[:, None]).T @ d2
+        mu2s.append(m2)
+        sds.append(np.sqrt(0.5 * np.trace(c2)))
+        inv_c = np.linalg.inv(c2 + 1e-6 * np.eye(2))
+        dr = x2_ref - m2
+        covs.append(np.mean(np.einsum("ni,ij,nj->n", dr, inv_c, dr) <= CHI2_90))
+    bias = np.linalg.norm(np.mean(mu2s, axis=0) - mu2_ref)
+    print(f"  {'Strong, edge+prior miss':24s}: ref_sd={sd_ref:6.1f} m | |bias|={bias:5.1f} m ({100*bias/sd_ref:.2f}%) | width={np.mean(sds)/sd_ref:.3f} | 90%_mass={100*np.mean(covs):.1f}%")
 
 
 if __name__ == "__main__":
